@@ -1,49 +1,75 @@
-# 과연 인간은 특별할까?
+# Are Humans Really Special?
 
-[English](English.md)　·　[실험 노트](Methods.md)　·　[익명화한 기록](runs.csv)　·　[가상의 시간표로 직접 해 보기](Ferry.md)
+Back when AI was nowhere near as good as it is now, my professor handed out an essay called [*The False Promise of ChatGPT*](https://www.nytimes.com/2023/03/08/opinion/noam-chomsky-chatgpt-ai.html), by Noam Chomsky, Ian Roberts and Jeffrey Watumull. I was thinking about AI a lot at the time. I remember being quite taken with the essay. I also remember arguing with it in my head as I read.
 
-예전에 교수님이 수업 시간에 나눠 주신 유인물이 있다. 노암 촘스키, 이언 로버츠, 제프리 워터멀이 쓴 [「ChatGPT의 거짓 약속」](https://www.nytimes.com/2023/03/08/opinion/noam-chomsky-chatgpt-ai.html)이었다. 지금에 비하면 AI가 한참 못하던 때였다. 꽤 감명 깊게 읽었는데, 읽으면서도 자꾸 토를 달고 싶었다.
+*Are we really that special?*
 
-과연, 과연 인간이 특별할까?
+There’s an apple in the essay. I open my hand and the apple falls. I can tell you, before I open my hand, that it’s going to fall. Ask me why it falls, though, and I find myself telling you about something that never happened. What if, just as I let go, there’d been no gravity?
 
-그 글에 사과가 하나 나온다. 손을 펴면 사과가 떨어질 거라고 말할 수 있다. 왜 떨어지느냐는 질문에 답하다 보면, 내가 사과를 들고 있던 그 순간에 중력이 없었더라면 어땠을지까지 생각하게 된다.
+I’d forgotten about that apple. It came back to me while I was trying to write a question for Humanity’s First Exam.
 
-[Humanity’s First Exam](https://www.kaggle.com/benchmarks/deepmind/hfe)에 낼 문제를 만들다가 한동안 잊고 지내던 그 사과가 생각났다.
+The idea was to find something so easy for people that you’d be surprised to see an AI get it wrong. I had a trip coming up and quite a bit of work to do. I figured I could spare an hour over the weekend. An hour and a half, maybe.
 
-주말에 한 시간, 길어도 한 시간 반이면 되지 않을까 싶었다.
+## One look
 
-## 하나를 더 셌다
+You’re walking down the street. You can see someone on the other side of a wall through a gap. A few steps later you can’t. If part of the wall came down, who else would you be able to see?
 
-나는 눈으로 선 하나 쓱 그어 보면 되는 문제를 냈다. 한 모델은 그림에서 좌표를 읽더니 선이 어디를 지나는지 계산하기 시작했다. 맞혔다. 꽤 복잡하게 얽힌 것도 따라갔다.
+Oh, right. Counterfactuals. Wasn’t this one of the things AI was supposed to have trouble with?
 
-한다. 얘네가 이걸 한다.
+I drew a little scene from above. All three models got it right. One of them read the coordinates off the drawing and worked out where a line of sight would cross the wall.
 
-그러다 한 모델이 물건을 하나 더 셌다. 왜 하나를 더 셌을까? 가만 보니 몇 개가 같은 방향으로 포개져 있었다. 이미지를 잘게 나눠서 보면 물건 하나가 둘로 보이기도 하나? 비슷한 모양으로 몇 장을 더 만들어 봤다. 이번에는 잘들 셌다.
+I’d traced the line with my eyes.
 
-내가 보자마자 알아본 건 경험 때문일 거라고 했다. 모델이 틀린 건 이미지를 조각으로 나눴기 때문일 거라고 했다.
+How did I do that? Do we run a little simulation in our heads, the way a game engine might? Have I walked past enough walls in my life to know what a few more steps will do to the view?
 
-그런데 ‘경험’이라고 뭉뚱그려도 되나?
+Experience, I suppose.
 
-생각해 보니 나는 모델이 왜 틀렸는지 알아보겠다고 그림을 몇 장씩 다시 그려 놓고, 내가 왜 맞혔는지는 단어 하나로 넘어갔다.
+Can I really lump all of that together and call it *experience*?
 
-## 잠깐만. 이게 어느 그림에 대한 답이지?
+I tried gears, too. Later on, I tried cables. I was quite sure the cables would do it. You can follow one with your eyes even where it disappears under another one. I put the models to work on a pretty good tangle.
 
-먼저 받은 답을 복사하는 동안 다음 그림을 미리 올려 뒀다. 그게 빨랐다. 그러다 내가 보고 있는 응답이 어느 그림에 딸려 온 건지 헷갈리기 시작했다.
+They could do it. They really could.
 
-끝내 짝을 확인하지 못한 응답이 아홉 개였다. 그중 일곱 개에는 이미 내가 오답이라고 적어 놨다.
+So I went back to an odd little mistake Sonnet had made early on, when all I’d asked it to do was count. It had counted one too many.
 
-아홉 개를 빼고 나서 한 가지가 더 신경 쓰였다.
+## Why one too many?
 
-**그때 모델이 내가 생각한 정답을 말했어도, 나는 그림을 잘못 올린 건 아닌지 확인했을까?**
+I read through Sonnet’s list to see where it had found the extra one. A few of the objects lay almost parallel, one partly covering another. I wondered if breaking the picture up into little patches could make two parts of the same object look like separate things.
+
+I made more pictures. I turned things round, moved them apart, crowded them together again. Most of the time the count came back right. I still don’t know where the extra one came from.
+
+By then I’d spent hours trying to explain how a model could get it wrong. I’d given myself one word to explain how I got it right.
+
+There was something else I’d left out. By the time I asked anyone to look at a picture, I knew where to look. I’d put the thing there.
+
+The person I most wanted to show the picture to was me, five minutes before I’d thought of it.
+
+## Which picture was that?
+
+I’d got into the habit of uploading the next picture while I was still copying the answers to the last one. It saved a little time. Then I looked at the answers on my screen and couldn’t quite say which picture they belonged to.
+
+I ended up setting nine answers aside. I’d already marked seven of them wrong.
+
+Here was a counterfactual I hadn’t thought to ask. If those answers had agreed with mine, would I have gone back to check which picture I’d sent?
+
+Somewhere in the middle of all this I came across [Terence Tao talking to Brian Greene](https://www.youtube.com/watch?v=yANot0ZsjvQ&t=5522s) about a kind of Copernican revolution in how we think about intelligence. I found myself taking the analogy a little further. Once you’ve got the Earth out of the center of the universe, it’s tempting to put the Sun there. Why does there have to be anything there at all? And why should intelligence need a center?
+
+I went back through my conversation with the AI that had been helping me make the questions. I was curious to see what I’d said to it as we were running out of time.
+
+> Could you take a while and really think about this with me? Go back over everything we’ve tried. Think about it as you walk down the street. Look at the world from your own point of view. Think about it while you’re looking at a mountain. Think about it in the shower.
+>
+> How is human intelligence different from artificial intelligence? Is it?
+
+I’d asked it to think in the shower.
+
+A little further down, I’d written this.
+
+> We might never find something that’s easy for people and hard for AI. Let’s give it everything we’ve got anyway.
+
+When I asked *Are we really that special?* I meant us humans.
+
+By the end of the week, *we* meant the AI and me.
 
 ---
 
-### 기록을 읽으려면
-
-세 모델이 모두 틀린 게 아홉 번이었다. 같은 그림에 같은 질문을 한 경우를 묶으니 네 가지였다. 위에서 짝을 잃어버린 응답 아홉 개는 이 집계에서 뺐다. 하나는 실행 횟수이고 하나는 응답 개수다.
-
-- [실험 노트](Methods.md)에서 샌드박스 105회를 세는 기준과 한계를 볼 수 있다. 이 기록으로 사람의 정답률을 알 수는 없다.
-- [시간표](Ferry.md)는 똑같은 정답률이 어떻게 나오는지 살펴보려고 따로 지어낸 예시다.
-- [운영진 안내](https://www.kaggle.com/benchmarks/deepmind/hfe/discussion/761622)에 따라 출제 후보와 제출물은 공개하지 않는다. [HFE 논문](https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf)과 [공개 문항](https://www.kaggle.com/datasets/deepmind/hfe-public)은 별도로 읽을 수 있다.
-
-실험을 설계하고 코드를 작성하고 이 기록을 정리·번역하는 과정에서 AI의 도움을 받았다.
+*The passages from our conversation are translated and condensed from Korean. I used AI to help with the experiments, code, editing and translation. I’ve kept [a separate account of the 105 trials](research/README.md).*

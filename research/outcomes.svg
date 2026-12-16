@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="602" viewBox="0 0 760 602" role="img" aria-labelledby="title desc">
+  <title id="title">How many models were wrong?</title>
+  <desc id="desc">Out of 88 fully scored runs, 35 had three correct answers, 22 had one wrong answer, 22 had two wrong answers and 9 had three wrong answers. Each dot represents one run.</desc>
+  <rect width="760" height="602" fill="#faf8f2"/>
+  <g fill="#162f45" font-family="Georgia, 'Times New Roman', serif">
+    <text x="46" y="71" font-size="41">How many models were wrong?</text>
+    <text x="48" y="115" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#455e6b">Each dot represents one of 88 fully scored runs.</text>
+    <path d="M48 146H712" stroke="#acb8b9" stroke-width="1.5"/>
+    <g fill="#162f45">
+      <text x="48" y="206" font-size="30" font-family="Arial, Helvetica, sans-serif">All three correct</text>
+      <text x="712" y="207" font-size="46" text-anchor="end" font-weight="bold">35</text>
+      <g fill="#244862">
+        <circle cx="55" cy="240" r="6.45"/>
+        <circle cx="72" cy="240" r="6.45"/>
+        <circle cx="89" cy="240" r="6.45"/>
+        <circle cx="106" cy="240" r="6.45"/>
+        <circle cx="123" cy="240" r="6.45"/>
+        <circle cx="152" cy="240" r="6.45"/>
+        <circle cx="169" cy="240" r="6.45"/>
+        <circle cx="186" cy="240" r="6.45"/>
+        <circle cx="203" cy="240" r="6.45"/>
+        <circle cx="220" cy="240" r="6.45"/>
+        <circle cx="249" cy="240" r="6.45"/>
+        <circle cx="266" cy="240" r="6.45"/>
+        <circle cx="283" cy="240" r="6.45"/>
+        <circle cx="300" cy="240" r="6.45"/>
+        <circle cx="317" cy="240" r="6.45"/>
+        <circle cx="346" cy="240" r="6.45"/>
+        <circle cx="363" cy="240" r="6.45"/>
+        <circle cx="380" cy="240" r="6.45"/>
+        <circle cx="397" cy="240" r="6.45"/>
+        <circle cx="414" cy="240" r="6.45"/>
+        <circle cx="443" cy="240" r="6.45"/>
+        <circle cx="460" cy="240" r="6.45"/>
+        <circle cx="477" cy="240" r="6.45"/>
+        <circle cx="494" cy="240" r="6.45"/>
+        <circle cx="511" cy="240" r="6.45"/>
+        <circle cx="540" cy="240" r="6.45"/>
+        <circle cx="557" cy="240" r="6.45"/>
+        <circle cx="574" cy="240" r="6.45"/>
+        <circle cx="591" cy="240" r="6.45"/>
+        <circle cx="608" cy="240" r="6.45"/>
+        <circle cx="637" cy="240" r="6.45"/>
+        <circle cx="654" cy="240" r="6.45"/>
+        <circle cx="671" cy="240" r="6.45"/>
+        <circle cx="688" cy="240" r="6.45"/>
+        <circle cx="705" cy="240" r="6.45"/>
+      </g>
+    </g>
+    <g fill="#162f45">
+      <text x="48" y="310" font-size="30" font-family="Arial, Helvetica, sans-serif">One wrong</text>
+      <text x="712" y="311" font-size="46" text-anchor="end" font-weight="bold">22</text>
+      <g fill="#244862">
+        <circle cx="55" cy="344" r="6.45"/>
+        <circle cx="72" cy="344" r="6.45"/>
+        <circle cx="89" cy="344" r="6.45"/>
+        <circle cx="106" cy="344" r="6.45"/>
+        <circle cx="123" cy="344" r="6.45"/>
+        <circle cx="152" cy="344" r="6.45"/>
+        <circle cx="169" cy="344" r="6.45"/>
+        <circle cx="186" cy="344" r="6.45"/>
+        <circle cx="203" cy="344" r="6.45"/>
+        <circle cx="220" cy="344" r="6.45"/>
+        <circle cx="249" cy="344" r="6.45"/>
+        <circle cx="266" cy="344" r="6.45"/>
+        <circle cx="283" cy="344" r="6.45"/>
+        <circle cx="300" cy="344" r="6.45"/>
+        <circle cx="317" cy="344" r="6.45"/>
+        <circle cx="346" cy="344" r="6.45"/>
+        <circle cx="363" cy="344" r="6.45"/>
+        <circle cx="380" cy="344" r="6.45"/>
+        <circle cx="397" cy="344" r="6.45"/>
+        <circle cx="414" cy="344" r="6.45"/>
+        <circle cx="443" cy="344" r="6.45"/>
+        <circle cx="460" cy="344" r="6.45"/>
+      </g>
+    </g>
+    <g fill="#162f45">
+      <text x="48" y="414" font-size="30" font-family="Arial, Helvetica, sans-serif">Two wrong</text>
+      <text x="712" y="415" font-size="46" text-anchor="end" font-weight="bold">22</text>
+      <g fill="#244862">
+        <circle cx="55" cy="448" r="6.45"/>
+        <circle cx="72" cy="448" r="6.45"/>
+        <circle cx="89" cy="448" r="6.45"/>
+        <circle cx="106" cy="448" r="6.45"/>
+        <circle cx="123" cy="448" r="6.45"/>
+        <circle cx="152" cy="448" r="6.45"/>
+        <circle cx="169" cy="448" r="6.45"/>
+        <circle cx="186" cy="448" r="6.45"/>
+        <circle cx="203" cy="448" r="6.45"/>
+        <circle cx="220" cy="448" r="6.45"/>
+        <circle cx="249" cy="448" r="6.45"/>
+        <circle cx="266" cy="448" r="6.45"/>
+        <circle cx="283" cy="448" r="6.45"/>
+        <circle cx="300" cy="448" r="6.45"/>
+        <circle cx="317" cy="448" r="6.45"/>
+        <circle cx="346" cy="448" r="6.45"/>
+        <circle cx="363" cy="448" r="6.45"/>
+        <circle cx="380" cy="448" r="6.45"/>
+        <circle cx="397" cy="448" r="6.45"/>
+        <circle cx="414" cy="448" r="6.45"/>
+        <circle cx="443" cy="448" r="6.45"/>
+        <circle cx="460" cy="448" r="6.45"/>
+      </g>
+    </g>
+    <g fill="#a94423">
+      <text x="48" y="518" font-size="30" font-family="Arial, Helvetica, sans-serif">All three wrong</text>
+      <text x="712" y="519" font-size="46" text-anchor="end" font-weight="bold">9</text>
+      <g fill="#b44929">
+        <circle cx="55" cy="552" r="6.45"/>
+        <circle cx="72" cy="552" r="6.45"/>
+        <circle cx="89" cy="552" r="6.45"/>
+        <circle cx="106" cy="552" r="6.45"/>
+        <circle cx="123" cy="552" r="6.45"/>
+        <circle cx="152" cy="552" r="6.45"/>
+        <circle cx="169" cy="552" r="6.45"/>
+        <circle cx="186" cy="552" r="6.45"/>
+        <circle cx="203" cy="552" r="6.45"/>
+      </g>
+    </g>
+  </g>
+</svg>
