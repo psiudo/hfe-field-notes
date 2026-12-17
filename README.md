@@ -16,7 +16,7 @@ The competition asked for problems that people could solve easily and the best A
 
 A few days later I was on question 49.
 
-## Does experience explain it?
+<br>
 
 How can I tell what will happen in a situation I’ve never been in?
 
@@ -34,11 +34,9 @@ Some people would still have the other wall in the way. One could see the dot al
 
 All three models got it right. I’d traced an imaginary line from each person to the dot. One model read coordinates off the drawing and calculated which walls each line of sight would intersect.
 
-## One too many
+I asked which gears would stop turning if I took one out, and how many cables in a tangle had the same color at both ends. All three models did well enough on those questions that I found myself wondering about a much simpler drawing. Why did one of them keep counting nine objects when I’d drawn eight?
 
-Which gears would stop turning if I took one out? Which plug belonged to which socket in a tangle of cables? I could make the drawings quite involved and the models still did well. I remembered an odd mistake one of them had made early on.
-
-I’d drawn eight small objects scattered about. The model counted nine. I asked again. Nine. Both times it listed the objects one by one, with their locations. Both times there was one more object along the bottom than I’d put there.
+I pulled up the picture again. I’d asked twice, and both times the model had listed the objects and their locations. I went through the lists item by item. In both, there was one more object along the bottom than I’d put there.
 
 Two objects lay nearly parallel there, one partly covering the other. Had the model counted the parts on either side of the overlap separately? If it processed the picture in patches, what happened to an object that straddled a boundary? I tried to reproduce the overlap in a fresh drawing. This time it counted eight.
 
@@ -50,7 +48,7 @@ I made several drawings trying to work out how the model had come up with one ex
 
 And I was the one who’d drawn eight. I knew how many things to look for. How easy would it be to count them if you were seeing the picture for the first time?
 
-## Reading two answers side by side
+<br>
 
 Sometimes I learned something from a right answer, too.
 
@@ -58,27 +56,25 @@ In one question I asked the reader to pick out all the items whose counts met a 
 
 That item didn’t qualify either way. The correct count ruled it out. So did the model’s count. Without the explanation I’d probably have given the model credit for reading the whole picture accurately.
 
-I also remember learning quite a bit from two wrong answers.
+On another drawing I asked for all seven counts in order. I made a second version of the drawing in which one count went down by one and another went up by one. I showed the pictures separately. The model got both questions wrong. Both times it counted one too many in the same spot, one I hadn’t touched.
 
-This time I asked for seven counts in order. I made a second version of the drawing in which one count went down by one and another went up by one. I showed the pictures separately. The model got both questions wrong. Both times it counted one too many in the same spot, one I hadn’t touched.
+I subtracted one list from the other, one number at a time. The errors canceled out. I could cover up both drawings and tell from those two lines of numbers exactly which count I’d decreased and which I’d increased.
 
-Subtract one list from the other, one number at a time, and the errors cancel. I could cover up both drawings and tell from those two lines of numbers exactly which count I’d decreased and which I’d increased.
+If I make a third drawing, I’d like to take one away in the very spot where the model counted one too many both times. Would its answer go down by one?
 
-That gave me a pretty good idea of where to make the next edit. I’d like to take one away in the very spot where the model counted one too many both times. Would its answer go down by one?
+A wrong answer would often give me an idea for another drawing. When all three models got one right, I usually moved on.
 
-## Rereading the question
+<br>
 
 Around then I came across [a conversation between Terence Tao and Brian Greene](https://www.youtube.com/watch?v=yANot0ZsjvQ&t=5522s). They spoke of a Copernican shift in how we think about our place at the center of the intellectual universe.
 
-I thought about which drawings I’d spent the most time with that week. When all three models got one right, I usually moved on. If even one missed, I opened the drawing again. A few questions stumped all three. I remember how pleased I was.
-
-There I’d been in class, taking issue with the idea that humans were special. Now I’d spent days hoping quite earnestly that an AI would have a terrible time seeing something a person could see at a glance.
+I remembered how pleased I’d been to find a question that stumped all three models. There I’d been in class, taking issue with the idea that humans were special. Now I’d spent days hoping quite earnestly that an AI would have a terrible time seeing something a person could see at a glance.
 
 That was exactly what the competition called for. It was an odd way to go about answering my own question, though. I wanted to know how people and AI differed, and I’d decided in advance which side had to be right.
 
-I began to wonder about the drawings I’d been so quick to put away.
+I began to wonder about the drawings I’d been so quick to put away. One of them was the drawing with the two walls.
 
-I reread the question about the wall. Before I asked who could see the red dot, I’d explained that a person could see it if a straight line from their eye to the dot crossed no wall.
+I went back and read the question. Before I asked who could see the red dot, I’d explained that a person could see it if a straight line from their eye to the dot crossed no wall.
 
 I’d wanted to be clear about what I meant by *see*. If I were entering the competition today, I’d probably keep that sentence.
 
