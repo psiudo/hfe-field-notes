@@ -1,70 +1,50 @@
 # Are Humans Really Special?
 
-Back when AI was nowhere near as good as it is now, my professor handed out an essay called [*The False Promise of ChatGPT*](https://www.nytimes.com/2023/03/08/opinion/noam-chomsky-chatgpt-ai.html), by Noam Chomsky, Ian Roberts and Jeffrey Watumull. I was thinking about AI a lot at the time. I remember being quite taken with the essay. I also remember arguing with it in my head as I read.
+A few years ago, a professor of mine handed out an essay by Noam Chomsky, Ian Roberts and Jeffrey Watumull called [*The False Promise of ChatGPT*](https://www.nytimes.com/2023/03/08/opinion/noam-chomsky-chatgpt-ai.html). I remember being quite taken with it. I also remember arguing with it in my head as I read.
 
 *Are we really that special?*
 
-There’s an apple in the essay. I open my hand and the apple falls. I can tell you, before I open my hand, that it’s going to fall. Ask me why it falls, though, and I find myself telling you about something that never happened. What if, just as I let go, there’d been no gravity?
+There’s an apple in the essay. I open my hand and the apple falls. Even before I open my hand, I can tell you it will fall. But ask me to explain why, and one of the most useful things I can tell you is what would have happened under circumstances neither of us has ever witnessed. Suppose gravity had ceased to act on the apple just as I let go.
 
-I’d forgotten about that apple. It came back to me while I was trying to write a question for Humanity’s First Exam.
+I’d forgotten about that apple. It came back to me while I was writing questions for Humanity’s First Exam.
 
-The idea was to find something so easy for people that you’d be surprised to see an AI get it wrong. I had a trip coming up and quite a bit of work to do. I figured I could spare an hour over the weekend. An hour and a half, maybe.
+The invitation was to find something people do so easily that it would surprise us to see a frontier AI get it wrong. I liked the idea of asking about things that hadn’t happened. Take a wall out of a street scene, for instance. Who can now see something they couldn’t see a moment ago?
 
-## One look
+I traced a line with my eyes. One of the models estimated coordinates from the drawing and calculated where the line would cross the wall. We agreed.
 
-You’re walking down the street. You can see someone on the other side of a wall through a gap. A few steps later you can’t. If part of the wall came down, who else would you be able to see?
+I kept thinking about what had gone into that glance. In a lifetime of walking down streets, how often have I seen a wall vanish? And how many times have I taken a step to one side to get a better look at something?
 
-Oh, right. Counterfactuals. Wasn’t this one of the things AI was supposed to have trouble with?
+Perhaps that’s part of what we mean by experience. The wall can stay put for a hundred years. A child walking past it gets a different view with every step.
 
-I drew a little scene from above. All three models got it right. One of them read the coordinates off the drawing and worked out where a line of sight would cross the wall.
+## Five minutes
 
-I’d traced the line with my eyes.
+On another question, a model gave the right answer. Its explanation, though, included a count I could check against the drawing. The count was wrong.
 
-How did I do that? Do we run a little simulation in our heads, the way a game engine might? Have I walked past enough walls in my life to know what a few more steps will do to the view?
+Sometimes two mistakes cancel each other out. Here there was no need for a second mistake. Both readings of the picture gave the same answer to the question I’d asked.
 
-Experience, I suppose.
+Imagine two friends looking at a timetable. The train leaves at 11:42. One reads 11:42, the other 11:47. Does the train leave before noon? They both say yes.
 
-Can I really lump all of that together and call it *experience*?
+Substitute every minute of the day for noon. The two friends will agree on 1,435 of the 1,440 answers. That’s better than 99 percent agreement.
 
-I tried gears, too. Later on, I tried cables. I was quite sure the cables would do it. You can follow one with your eyes even where it disappears under another one. I put the models to work on a pretty good tangle.
+Now imagine the second friend suggesting they meet on the platform at 11:45.
 
-They could do it. They really could.
+Only five questions would have brought their disagreement to light. Anyone who knows both readings can pick one of those five on the first try.
 
-So I went back to an odd little mistake Sonnet had made early on, when all I’d asked it to do was count. It had counted one too many.
+That became my favorite part of writing the questions. I’d read an answer and try to work out what the picture would have to look like for the answer to make perfect sense. Sometimes I could draw that picture. Then I could put the two drawings side by side and ask what, precisely, ought to change.
 
-## Why one too many?
+An unexpected pleasure of doing this was finding a use for the explanations that accompanied *correct* answers. Every so often, one of them would tell me where to put 11:45.
 
-I read through Sonnet’s list to see where it had found the extra one. A few of the objects lay almost parallel, one partly covering another. I wondered if breaking the picture up into little patches could make two parts of the same object look like separate things.
+## Who sets the questions?
 
-I made more pictures. I turned things round, moved them apart, crowded them together again. Most of the time the count came back right. I still don’t know where the extra one came from.
+There’s a peculiar privilege in being the person who writes the exam. You get to decide how often 11:45 comes around.
 
-By then I’d spent hours trying to explain how a model could get it wrong. I’d given myself one word to explain how I got it right.
+In choosing the things we find effortless as a measure of intelligence, how much of ourselves have we put into the definition?
 
-There was something else I’d left out. By the time I asked anyone to look at a picture, I knew where to look. I’d put the thing there.
+Around that time I heard [Terence Tao talking with Brian Greene](https://www.youtube.com/watch?v=yANot0ZsjvQ&t=5522s) about a Copernican turn in the way we think about intelligence. I found myself following the analogy a little further. Once you’ve moved the Earth out of the center of the universe, there’s a temptation to put the Sun in its place. Why should the universe need a center at all? Why should intelligence?
 
-The person I most wanted to show the picture to was me, five minutes before I’d thought of it.
+Even the simple matter of who was setting the exam had become rather interesting. I’d spent much of the week working with an AI, looking for questions that other AIs would have trouble answering. Toward the end I asked it to go back over everything we’d tried and see if it could think of something we’d missed.
 
-## Which picture was that?
-
-I’d got into the habit of uploading the next picture while I was still copying the answers to the last one. It saved a little time. Then I looked at the answers on my screen and couldn’t quite say which picture they belonged to.
-
-I ended up setting nine answers aside. I’d already marked seven of them wrong.
-
-Here was a counterfactual I hadn’t thought to ask. If those answers had agreed with mine, would I have gone back to check which picture I’d sent?
-
-Somewhere in the middle of all this I came across [Terence Tao talking to Brian Greene](https://www.youtube.com/watch?v=yANot0ZsjvQ&t=5522s) about a kind of Copernican revolution in how we think about intelligence. I found myself taking the analogy a little further. Once you’ve got the Earth out of the center of the universe, it’s tempting to put the Sun there. Why does there have to be anything there at all? And why should intelligence need a center?
-
-I went back through my conversation with the AI that had been helping me make the questions. I was curious to see what I’d said to it as we were running out of time.
-
-> Could you take a while and really think about this with me? Go back over everything we’ve tried. Think about it as you walk down the street. Look at the world from your own point of view. Think about it while you’re looking at a mountain. Think about it in the shower.
->
-> How is human intelligence different from artificial intelligence? Is it?
-
-I’d asked it to think in the shower.
-
-A little further down, I’d written this.
-
-> We might never find something that’s easy for people and hard for AI. Let’s give it everything we’ve got anyway.
+Only later did I notice what had happened to a word in the question I’d carried away from that classroom.
 
 When I asked *Are we really that special?* I meant us humans.
 
@@ -72,4 +52,4 @@ By the end of the week, *we* meant the AI and me.
 
 ---
 
-*The passages from our conversation are translated and condensed from Korean. I used AI to help with the experiments, code, editing and translation. I’ve kept [a separate account of the 105 trials](research/README.md).*
+*The timetable is a thought experiment. I’ve kept [a separate account of 105 sandbox trials](research/README.md). I used AI to help design the experiments, write code, edit and translate.*

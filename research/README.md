@@ -2,15 +2,21 @@
 
 Nine times, all three models got a question wrong. When I went back through the pictures, those nine trials came down to four different pairings of a picture and a question.
 
-I kept 105 trials from the Humanity’s First Exam sandbox. Each trial was meant to give three models the same picture and question. I could grade all three answers in 88 trials.
+I recorded 105 trials in the Humanity’s First Exam sandbox. Each trial paired a picture and a question with three models. In 88 trials all three outcomes could be scored.
 
 <p align="center"><img src="outcomes.svg" width="640" alt="All three were right in 35 trials. One was wrong in 22, two were wrong in 22, and all three were wrong in nine."></p>
 
 Of the four questions that fooled all three models, two did it three times each. One did it twice. The last one did it once, and on the other try one model got it right.
 
-I kept going back to the pictures that surprised me. That helped me catch an answer changing when the picture stayed put. It also gave the hardest pictures extra weight in the chart.
+I repeated some of the most interesting cases. The chart gives those pictures extra weight. It describes what happened during the search, including the repeats.
 
-I didn’t run a corresponding test with people. If I did this again, I’d show each picture to someone who hadn’t helped make it, on the same size screen the next person would use. I’d ask for their answer before saying what had caught my eye.
+Human accuracy is a separate question. These trials measured model responses only. A useful comparison would give first-time readers the same picture at the same size and record their initial answers before offering any hints.
+
+## The five minutes on the timetable
+
+The essay considers two readings of the same departure time. For a question of the form “Does it leave before this time?”, a train at 11:42 and one at 11:47 give different answers only at 11:43, 11:44, 11:45, 11:46 and 11:47. The last one counts because a train leaving at 11:47 does not leave *before* 11:47.
+
+A longer test could add hundreds of questions outside that interval without learning anything more about which time the reader saw.
 
 ## Why I kept the answers
 
@@ -33,7 +39,7 @@ A score of two out of three loses that distinction. The answers tell us who swit
 
 ## Counting the trials
 
-The [anonymous record](runs.csv) gives one outcome per model per trial. There are 186 right answers, 97 wrong answers and 32 entries I set aside. Those include generation failures, ambiguous questions, uncertain answers and the nine responses I couldn’t confidently match to a picture. Together they affect 17 trials.
+The [anonymous record](runs.csv) contains 186 correct answers, 97 wrong answers and 32 excluded outcomes across 315 entries. The exclusions cover missing or unresolved answers, ambiguous wording and nine replies without a verified image match. Seventeen trials had at least one exclusion.
 
 The 105 trials used 83 different combinations of picture and question. Of those, 72 had at least one fully graded trial and 13 had more than one. The letters A, B and C were shuffled separately for every trial. They can’t be used to compare models across trials.
 
