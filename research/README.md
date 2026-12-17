@@ -21,13 +21,15 @@ All nine misses came from four pairs I went back to. Two produced three unanimou
 
 Why was there no unanimous miss among the 59 pairs I tried only once? Whenever all three models missed, I went back for another look. The first miss helped decide which row of the table the pair would end up in. You could read this table backward and come away thinking that repetition made the questions harder.
 
-## What I would ask a second time
+## What I would try next
 
-In the [essay](../README.md), a friend mistakes an 11:42 departure for 11:47. Asking whether the train leaves before noon lets both readings pass. To separate those two readings with one yes-or-no question, I could ask whether the train is scheduled to leave before 11:45.
+In the [essay](../README.md) I describe a drawing where I spelled out the rule for deciding who could see a target. I’d like to run the same question with and without that sentence.
 
-That question is easy to choose once I know the two readings. In an experiment I often have to work backward from a surprising reply. What would the picture have to look like for that answer to be right? Once I can draw that second picture, I can ask a question whose answer ought to change between the two. I also want a question whose answer should stay the same. Otherwise a reader who changes every answer whenever I redraw anything can look remarkably attentive.
+I’d keep the positions, the viewing direction and the exact points to be compared unambiguous in both versions. Each person would see just one version. I’d ask for an answer first, then ask what they used to decide. For the models I’d use fresh sessions with the same settings and the same number of trials in each condition, chosen in advance.
 
-The hardest part of the competition for me to judge was how easy the drawings would be for someone else. I knew what I’d put in them. A useful next step would be to give each reader just one version, at the same display size, and record their first answer before showing them its partner. I have no comparable set of human scores for these trials.
+If leaving the rule out led readers to disagree about what the question meant, I’d want to know that before interpreting a drop in accuracy. Even a clean difference would tell me how helpful the instruction was on this drawing. It would take more evidence to say how anyone learned the rule.
+
+This is a proposed experiment. The log below records only the outcomes of the original model trials.
 
 ## What the log preserves
 
@@ -71,18 +73,4 @@ for tries, count in sorted(Counter(map(len, pairs.values())).items()):
 
 </details>
 
-<details>
-<summary>Try two edits that both score two out of three</summary>
-
-This is a fictional example you can run with `python3 ferry.py`.
-
-A departure board lists Oak at 08:05 and Bay at 08:15. I ask which ferry leaves first. Three readers all pick Bay. Each row below starts over from the original board.
-
-| Edit | First line | Second line | Correct ferry | Replies |
-| :--- | :--- | :--- | :--- | :--- |
-| Swap the departure times | Oak at 08:15 | Bay at 08:05 | Bay | Oak, **Bay**, **Bay** |
-| Swap the two rows | Bay at 08:15 | Oak at 08:05 | Oak | **Oak**, Bay, **Oak** |
-
-With the times swapped, two readers are now right because I made their original answer true. With the rows swapped, two are now right because they changed their answers. The final score alone can’t tell me which happened.
-
-</details>
+[Are Humans Really Special?](../README.md)

@@ -6,9 +6,9 @@ Back when AI was still fairly clumsy, a professor of mine handed out copies of [
 
 *Are we really that special?*
 
-There’s an apple in the essay. I’m holding it in my hand. I can tell you in advance that if I open my hand, the apple will fall. To explain why it fell, I ought to be able to tell you something about an event that never took place. Had gravity exerted no force on the apple, it wouldn’t have fallen.
+There’s an apple in the essay. I can tell you in advance that if I let go of the apple in my hand, it’ll fall. When I explain why it fell, I find myself saying something about an event that never took place. Had gravity exerted no force on the apple, it wouldn’t have fallen.
 
-Here’s where I wanted to put my hand up. Suppose we can tell the difference between someone who understands why the apple fell and someone who just knew it would. How do we know that distinction lines up so neatly with the one between a person and a machine?
+I agreed that there was a difference between knowing the apple would fall and knowing why. What I wondered was how we could be so sure that the distinction lined up with the one between a person and a machine.
 
 I’d forgotten about the apple until I started writing questions for Humanity’s First Exam.
 
@@ -20,78 +20,72 @@ A few days later I was on question 49.
 
 How can I tell what will happen in a situation I’ve never been in?
 
-I spot a friend across the street just as a bus pulls up and blocks my view. If the bus is about to leave, I keep an eye on the back end of it. If it looks like it’ll be there a while, I walk a few steps to one side. Even on a street I’ve never been down before, I have a pretty good idea which way to go.
+When something blocks my view, I move to get a better look. I usually have a pretty good idea, before I move, whether leaning a little to one side will do or whether I’ll have to stand up. I’ve had plenty of practice.
 
-Experience, I suppose. But consider how different those two experiences look. When I stand still, the bus moves. When I walk, even the trees and buildings across the street shift in my field of view. What have I picked up over the years that I can use in both situations?
+I wondered how much I was lumping together under the word *experience*. Sometimes I move. Sometimes the thing blocking my view moves. What I see is different each time. What have I learned from all those experiences that tells me where to move in an arrangement I’ve never seen before?
 
-Either way, I see my friend again the instant the bus clears the line between us. If we can abstract a spatial relationship like that from all the scenes we’ve seen, it makes sense that we’d be able to predict what happens in a new one.
+One possibility is that I’ve learned to abstract a spatial relationship between my eyes, the thing I’m trying to see and whatever’s in the way. That would let me draw on what I’ve learned by moving around to predict what I’d see if I stood still and someone took away the obstruction.
 
-It occurred to me that an AI might learn the same thing.
+By that point I was wondering whether an AI could learn the same relationship from enough different scenes.
 
-I drew a bird’s-eye view of four people, two walls and a red dot. Who can’t see the dot now but would be able to see it if I took away one particular wall? I could get at the kind of counterfactual reasoning that interested me by taking out a wall. Gravity could stay.
+One of my first drawings was a view from above of four people, two walls and a red dot. If I took away one particular wall, who would be able to see the dot for the first time?
 
-All three models got it right. I’d traced an imaginary line from each person to the dot. One model read coordinates off the drawing and worked out where each line of sight would intersect a wall.
+Some people would still have the other wall in the way. One could see the dot all along. You had to consider the view both before and after the change. I liked being able to ask a question about counterfactual reasoning with such a simple drawing.
 
-If someone had asked me to show my work, I’d probably have taken out a ruler and drawn the lines. I’d be a little put out if someone took that as proof I needed a ruler to solve the problem.
-
-How much, then, was I entitled to infer from the coordinates in the model’s reply?
+All three models got it right. I’d traced an imaginary line from each person to the dot. One model read coordinates off the drawing and calculated which walls each line of sight would intersect.
 
 ## One too many
 
-Which gears would stop turning if I took one out? Where did the other end of a cable come out of a tangle? I could make the drawings quite involved and the three models still did well. So I went back to an odd mistake one of them had made early on.
+Which gears would stop turning if I took one out? Which plug belonged to which socket in a tangle of cables? I could make the drawings quite involved and the models still did well. I remembered an odd mistake one of them had made early on.
 
-I’d drawn eight small objects scattered across a table. The model counted nine. I asked again. Nine. Both times it listed the objects one by one, with their locations. Both times there was one more object along the bottom than I’d put there.
+I’d drawn eight small objects scattered about. The model counted nine. I asked again. Nine. Both times it listed the objects one by one, with their locations. Both times there was one more object along the bottom than I’d put there.
 
-Two objects lay nearly parallel there, one partly covering the other. Had the model counted the part that disappeared under its neighbor and the part that came out the other side as two separate things? If it processed the picture in patches, what happened to an object that straddled a boundary? I tried to reproduce the overlap in a fresh drawing. This time it counted eight. On another drawing it gave me ten and then nine without my changing a thing.
+Two objects lay nearly parallel there, one partly covering the other. Had the model counted the parts on either side of the overlap separately? If it processed the picture in patches, what happened to an object that straddled a boundary? I tried to reproduce the overlap in a fresh drawing. This time it counted eight.
 
-I made several drawings trying to figure out how the model had come up with one extra object. As for how I’d arrived at eight, I’d been perfectly happy with *I can just see it.*
+I had another drawing with nine objects. The first time I showed it to the model, it counted ten. I showed it the same picture again and it counted nine. I turned the picture upside down. Ten again.
 
-And I was the one who’d drawn eight.
+If I’d kept just the last two replies, I might well have blamed the extra count on the rotation.
 
-I knew there were eight things in the picture and I could find all eight. How easy would it be to count them if you were seeing the picture for the first time?
+I made several drawings trying to work out how the model had come up with one extra object. As for how I’d arrived at eight in that first picture, I’d been perfectly happy with *I can just see it.*
 
-## What time’s our train again?
+And I was the one who’d drawn eight. I knew how many things to look for. How easy would it be to count them if you were seeing the picture for the first time?
+
+## Reading two answers side by side
 
 Sometimes I learned something from a right answer, too.
 
-One model got full credit for an answer, but a number in its explanation caught my eye. The model had miscounted something in the picture. Had it made a second mistake that happened to cancel the first? I put the correct number in its place. The answer still came out right.
+In one question I asked the reader to pick out all the items whose counts met a particular condition. A model picked exactly the right ones. Then I read its explanation. One of the counts was wrong.
 
-Say a friend and I are catching the 11:42 train. My friend has misread the timetable and thinks it leaves at 11:47.
+That item didn’t qualify either way. The correct count ruled it out. So did the model’s count. Without the explanation I’d probably have given the model credit for reading the whole picture accurately.
 
-“Our train leaves before noon, right?”
+I also remember learning quite a bit from two wrong answers.
 
-“Yeah. See you on the platform at 11:45.”
+This time I asked for seven counts in order. I made a second version of the drawing in which one count went down by one and another went up by one. I showed the pictures separately. The model got both questions wrong. Both times it counted one too many in the same spot, one I hadn’t touched.
 
-Both 11:42 and 11:47 are before noon. My friend answered my question perfectly. Had he stopped at “yeah,” I’d have hung up quite confident he’d read the timetable correctly.
+Subtract one list from the other, one number at a time, and the errors cancel. I could cover up both drawings and tell from those two lines of numbers exactly which count I’d decreased and which I’d increased.
 
-In real life I’d probably just ask him what time the train leaves. As a test writer, I found it remarkably easy to supply the 11:42 myself and hear it in his “yeah.”
+That gave me a pretty good idea of where to make the next edit. I’d like to take one away in the very spot where the model counted one too many both times. Would its answer go down by one?
 
-I also remember a model getting two questions wrong. Each called for a list of seven counts. I edited two places in a drawing so that one count would go down by one and another would go up by one. I showed the model the two versions separately.
+## Rereading the question
 
-I lined up the replies. Both counts I’d changed came back exactly right. The model had counted one too many in the same untouched spot both times.
+Around then I came across [a conversation between Terence Tao and Brian Greene](https://www.youtube.com/watch?v=yANot0ZsjvQ&t=5522s). They spoke of a Copernican shift in how we think about our place at the center of the intellectual universe.
 
-Two wrong answers went into my spreadsheet. Which column was I supposed to use for the fact that the model had picked up both changes?
+I thought about which drawings I’d spent the most time with that week. When all three models got one right, I usually moved on. If even one missed, I opened the drawing again. A few questions stumped all three. I remember how pleased I was.
 
-## We
+There I’d been in class, taking issue with the idea that humans were special. Now I’d spent days hoping quite earnestly that an AI would have a terrible time seeing something a person could see at a glance.
 
-That week I did find a few questions all three models missed. It makes me smile to remember how pleased I was. There I’d been in class, taking issue with the idea that humans were special. Now I’d spent days hoping quite earnestly that there was something a person would see at a glance and an AI would have a terrible time seeing at all.
+That was exactly what the competition called for. It was an odd way to go about answering my own question, though. I wanted to know how people and AI differed, and I’d decided in advance which side had to be right.
 
-Of course, I needed something to submit. Was that all it was?
+I began to wonder about the drawings I’d been so quick to put away.
 
-I’d been using myself as the measure all week. When an AI struggled with something obvious to me, I wanted to know why. Surely it would be just as interesting to find things an AI could pick out instantly that I could barely see. I hadn’t thought to keep a collection of those.
+I reread the question about the wall. Before I asked who could see the red dot, I’d explained that a person could see it if a straight line from their eye to the dot crossed no wall.
 
-Around then I came across [a conversation between Terence Tao and Brian Greene](https://www.youtube.com/watch?v=yANot0ZsjvQ&t=5522s). They spoke of a Copernican shift in how we think about our place in the intellectual universe. Once you’ve given up the idea that the Earth is at the center of the universe, it’s tempting to put the Sun in its place. Why should the universe need a center at all? Why should intelligence?
+I’d wanted to be clear about what I meant by *see*. If I were entering the competition today, I’d probably keep that sentence.
 
-While writing this I went back through the conversations I’d had that week. I’d been talking to an AI the whole time, coming up with questions, making the drawings, puzzling over a strange reply and deciding what to change next. On the morning of the deadline I woke up, took a look at the results and said to the AI, *저희 제출합시다.*
+Would the models have thought to draw a line from each eye to the dot on their own? That was closer to what I’d been curious about in the first place. In trying to write a clear question, I’d explained that part myself.
 
-“Let’s submit.” In Korean I’d even put in the word for *we*.
-
-Back in that classroom, when I’d wondered whether *we* were really so special, I’d meant the human race.
-
-By the morning of the deadline, *we* meant the AI and me.
+Next time I’d like to give people and models the same picture, some with that sentence in the question and some without. I’d like to know how much difference that one line makes to each group.
 
 ---
 
 [The experiments and how I counted them](research/README.md)
-
-*I made up the train story. I worked with AI on the experiments, drawings, code, writing and translation.*
